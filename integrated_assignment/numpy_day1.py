@@ -175,16 +175,16 @@
 
 
 
-def string(s):
-    l=[]
-    def backtrack(ind,sub_str):
-        if ind==len(s):
-            l.append("".join(sub_str))
-            return 0
-        sub_str.append(s[ind])
-        backtrack(ind+1,sub_str)
-        sub_str.pop()
-        backtrack(ind+1,sub_str)
-    backtrack(0,[])
-    return l
-print(string("abc"))
+# def string(s):
+#     l=[]
+#     def backtrack(ind,sub_str):
+#         if ind==len(s):
+#             l.append("".join(sub_str))
+#             return 0
+#         sub_str.append(s[ind])
+#         backtrack(ind+1,sub_str)
+#         sub_str.pop()
+#         backtrack(ind+1,sub_str)
+#     backtrack(0,[])
+#     return l
+# print(string("abc"))
